@@ -57,7 +57,7 @@ I am interested in applying my technical and analytical skills to practical proj
 
 **Project Repository:** [AI-Powered Autonomous Discovery](https://github.com/khole2004/AI-Powered-Autonomous-Discovery/tree/feature/synthesis-dashboard/module%205)
 
-**Status:** Dashboard implemented and tested with sample data. Actual integration with other modules was pending.
+**Status:** Dashboard implemented and tested with sample data. Integration with other modules was not completed at the time of development.
 
 ## 📜 Certifications
 
