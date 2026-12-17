@@ -41,6 +41,24 @@ I am interested in applying my technical and analytical skills to practical proj
 - Studied approaches combining Artificial Intelligence and blockchain concepts.
 - Explored technology-based approaches to improve digital transaction security.
 
+## 💼 Internship Project
+
+### AI-Powered Autonomous Discovery System
+
+**My Contribution: Module 5 – Research Synthesis, Dashboard and Evaluation**
+
+- Designed and developed a Streamlit-based research dashboard.
+- Displayed research paper details, images, and table counts.
+- Added statistical evaluation and missing-field sections.
+- Created execution log visualization.
+- Implemented JSON report download functionality.
+
+**Technologies:** Python, Streamlit, JSON, Pandas
+
+**Project Repository:** [AI-Powered Autonomous Discovery](https://github.com/khole2004/AI-Powered-Autonomous-Discovery/tree/feature/synthesis-dashboard/module%205)
+
+**Status:** Dashboard implemented and tested with sample data. Actual integration with other modules was pending.
+
 ## 📜 Certifications
 
 - Python Programming – APSSDC
